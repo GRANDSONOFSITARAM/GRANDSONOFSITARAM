@@ -47,7 +47,7 @@
 ### 📹 Latest From YouTube: [Grandson of Sitaram]
 I simplify complex tech topics for the community. 
 <p align="left">
-  <a href="https://www.youtube.com/@YOUR_CHANNEL_ID" target="blank">
+  <a href="https://www.youtube.com/@grandsonofsitaram" target="blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/grandsonofsitaram" target="blank">
