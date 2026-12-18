@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Subtitle -->
 <p align="center">
-  <a href="https://goscommunity.tech">
+  <a href="https://gos-community.vercel.app/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D1FF&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=70&lines=Building+for+the+village%2C+thinking+for+the+world.;AI+%26+ML+%7C+Full-Stack+Engineering+%7C+Tech+for+Social+Good" alt="Typing SVG" />
   </a>
 </p>
