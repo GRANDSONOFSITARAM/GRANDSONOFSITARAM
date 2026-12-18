@@ -12,8 +12,8 @@
 
 <!-- Credentials & Highlights Badges -->
 <p align="center">
-  <a href="https://goscommunity.tech">
-    <img src="https://img.shields.io/badge/GOS_Community-goscommunity.tech-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="GOS Community" />
+  <a href="https://gos-community.vercel.app/">
+    <img src="https://img.shields.io/badge/GOS_Community-Live_Site-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="GOS Community" />
   </a>
   <img src="https://img.shields.io/badge/Hacktoberfest-4x_Contributor-FF7518?style=for-the-badge&logo=hacktoberfest&logoColor=white" alt="4x Hacktoberfest Contributor" />
   <img src="https://img.shields.io/badge/JEE_Mains-Qualified-F59E0B?style=for-the-badge" alt="JEE Mains Qualified" />
@@ -29,7 +29,7 @@
 ```yaml
 name: "Grandson of Sitaram"
 education: "B.Tech in Computer Science (AI & ML)"
-community: "Founder @ GOS COMMUNITY (goscommunity.tech)"
+community: "Founder @ GOS COMMUNITY (gos-community.vercel.app)"
 motto: "Connect. Create. Collaborate."
 open_source: "4x Consecutive Hacktoberfest Contributor"
 certifications:
@@ -54,15 +54,15 @@ focus:
 | :--- | :--- |
 | 🤖 **AI for All** | Exploring practical machine learning, emerging AI ecosystems, and building intelligent tools for real-world problems. |
 | 🌾 **Rural & Grassroots Tech** | Designing accessible technology initiatives tailored for **Farmers, Village Communities, and Rural Education**. |
-| 🌐 **Open Source & Community** | Leading **[GOS COMMUNITY](https://goscommunity.tech)** — a student-led collective empowering peers through Git, hackathons, and collaborative engineering. |
+| 🌐 **Open Source & Community** | Leading **[GOS COMMUNITY](https://gos-community.vercel.app/)** — a student-led collective empowering peers through Git, hackathons, and collaborative engineering. |
 | 🧠 **Mindful Engineering** | Balancing technical rigor with mental clarity, empathy, and sustainable growth (IITK Certified). |
 
 ---
 
 ### 🚀 Featured Initiative
 
-<a href="https://goscommunity.tech">
-  <img align="right" src="https://img.shields.io/badge/Visit-goscommunity.tech-00D1FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Visit GOS Community" />
+<a href="https://gos-community.vercel.app/">
+  <img align="right" src="https://img.shields.io/badge/Visit-gos--community.vercel.app-00D1FF?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="Visit GOS Community" />
 </a>
 
 #### 🌐 **GOS COMMUNITY** — *Connect. Create. Collaborate.*
@@ -118,8 +118,8 @@ An international, student-led open-source and AI innovation collective built to 
 > I simplify complex tech topics for the community on YouTube and collaborate with builders worldwide.
 
 <p align="center">
-  <a href="https://goscommunity.tech" target="_blank">
-    <img src="https://img.shields.io/badge/GOS_Community-0D1117?style=for-the-badge&logo=globe&logoColor=00D1FF" alt="Website" />
+  <a href="https://gos-community.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/GOS_Community-0D1117?style=for-the-badge&logo=vercel&logoColor=00D1FF" alt="Website" />
   </a>
   <a href="https://www.youtube.com/@grandsonofsitaram" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
